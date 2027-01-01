@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Parain2027 — Demandez à votre maire de parrainer</title>
+  <meta name="description" content="Parain2027 : les citoyens demandent à leur maire de parrainer un candidat à l'élection présidentielle. Une page pour chacune des 34 969 communes de France. Démonstration (POC).">
+  <meta name="theme-color" content="#0a3ca0">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="tricolore" aria-hidden="true"></div>
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="#/">PARAIN<span>2027</span></a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="#/comprendre">Comprendre</a>
+        <span class="pill pill-poc" title="Démonstration : candidats et compteurs fictifs">POC · démo</span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="wrap" aria-live="polite">
+    <div class="loading"><span class="spinner"></span>Chargement…</div>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-grid">
+      <div>
+        <div class="brand small">PARAIN<span>2027</span></div>
+        <p>Les citoyens demandent à leur maire de parrainer un candidat. Un site, toutes les communes — démonstration technique.</p>
+      </div>
+      <div>
+        <h4>Sources</h4>
+        <ul>
+          <li><a href="https://www.conseil-constitutionnel.fr/les-parrainages" target="_blank" rel="noopener">Conseil constitutionnel — parrainages</a></li>
+          <li><a href="https://www.data.gouv.fr/datasets/repertoire-national-des-elus-1" target="_blank" rel="noopener">Répertoire national des élus</a></li>
+          <li><a href="https://lannuaire.service-public.fr/" target="_blank" rel="noopener">Annuaire de l'administration</a></li>
+          <li><a href="https://geo.api.gouv.fr/" target="_blank" rel="noopener">geo.api.gouv.fr</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Le site</h4>
+        <ul>
+          <li><a href="#/comprendre">Comment ça marche</a></li>
+          <li><a href="#/comprendre">Ce que le site n'est pas</a></li>
+          <li><a href="https://github.com/hermespromox/parain2027" target="_blank" rel="noopener">Code source</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap foot-bottom">
+      <span>Site amateur de démonstration · éditeur : Hassine Achour, particulier · hébergeur : Vercel</span>
+      <span>Pas un site officiel · ne soutient aucun candidat · aucun vote</span>
+    </div>
+  </footer>
+
+  <noscript>
+    <div class="wrap" style="padding:30px 0">Ce site nécessite JavaScript pour afficher les 34 969 communes.</div>
+  </noscript>
+  <div id="modal-root"></div>
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>
