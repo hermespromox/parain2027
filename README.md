@@ -1,5 +1,7 @@
 # Parain2027 — POC
 
+**En ligne : https://parain2027.vercel.app** · code source : https://github.com/hermespromox/parain2027
+
 **Les citoyens demandent à leur maire de parrainer un candidat à l'élection présidentielle de 2027.**
 Une page pour chacune des 34 969 communes de France, avec son maire et le contact de la mairie.
 
